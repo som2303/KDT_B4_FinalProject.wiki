@@ -1,1 +1,1 @@
-Welcome to the KDT_B4_FinalProject wiki!
+자세한 wiki내용은 [링크](https://github.com/YJJonatanLee/KDT_B4_FinalProject/wiki)에서 확인할 수 있습니다.
